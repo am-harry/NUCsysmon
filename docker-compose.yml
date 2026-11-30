@@ -1,0 +1,15 @@
+version: '3.9'
+
+services:
+  nuc-monitor:
+    build: .
+    container_name: nuc_sysmon
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1
+    deploy:
+      resources:
+        limits:
+          memory: 256M

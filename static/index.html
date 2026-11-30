@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUC System Monitor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>NUC System Monitor</h1>
+            <div id="status-badge" class="badge">System Online</div>
+        </header>
+
+        <main class="dashboard">
+            <div class="card" id="cpu-card">
+                <h2>CPU Usage</h2>
+                <div class="value-container">
+                    <span id="cpu-value">0</span><span class="unit">%</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="cpu-progress" class="progress-fill"></div>
+                </div>
+            </div>
+
+            <div class="card" id="ram-card">
+                <h2>Memory (RAM)</h2>
+                <div class="value-container">
+                    <span id="ram-value">0.0</span><span class="unit">GB</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="ram-progress" class="progress-fill"></div>
+                </div>
+                <div class="details" id="ram-details">-- / -- GB</div>
+            </div>
+
+            <div class="card" id="disk-card">
+                <h2>Disk Storage (/)</h2>
+                <div class="value-container">
+                    <span id="disk-value">0</span><span class="unit">%</span>
+                </div>
+                <div class="progress-bar">
+                    <div id="disk-progress" class="progress-fill"></div>
+                </div>
+                <div class="details" id="disk-details">-- / -- GB</div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Last updated: <span id="last-updated">Never</span></p>
+        </footer>
+    </div>
+    <script src="/static/app.js"></script>
+</body>
+</html>
